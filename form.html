@@ -3,91 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>form</title>
+    <title>Shoping website</title>
   </head>
   <body>
-    <fieldset>
-      <legend>BioData</legend>
-      <form action="./response.html">
-        <label for="name">Username:</label>
-        <input
-          type="text"
-          name="name"
-          id="name"
-          placeholder="Enter Your Name"
-        />
-        <br /><br />
-        <label for="Password">Password:</label>
-        <input type="Password" name="Pass" id="pass" />
+    <link rel="stylesheet" href="experiment6.css" />
+    <!-- <h1>Welcome to our Shoping website</h1> -->
+    <div class="outer">
+      <h2 id="shop-name">Shopeasy</h2>
 
-        <br /><br />
-        <label for="DOB">DOB:</label>
-        <input type="date" name="DOB" id="DOB" />
-        
-        <br /><br />
-        <label for="gender">Gender:</label>
-        <input type="radio" name="Gender" id="Gender" /><label for="Gender"
-          >Male</label
-        >
-        <input type="radio" name="Gender" id="Gender" /><label for="Gender"
-          >Female</label
-        >
+      <div id="product-container">
+        <div id="product-image">
+          <img
+            src="https://www.bing.com/th/id/OIP.bD3dT2CazF4__z4TJVz8FQHaHR?w=193&h=189&c=8&rs=1&qlt=90&o=6&dpr=1.4&pid=ImgAns&rm=2"
+            alt="T-shirt"
+          />
+        </div>
 
-        <br /><br />
-
-        <label for="hobb">Hobbies:</label>
-        <input type="checkbox" name="hobb1" id="hobb" /><label for="hobb"
-          >CRICKET</label
-        >
-        <input type="checkbox" name="hobb2" id="hobb" /><label for="hobb"
-          >FOOTBALL</label
-        >
-
-        <br /><br />
-        <label for="add">ADDRESS:</label>
-
-        <textarea name="add" id="add"></textarea>
-
-        <br /><br />
-        <label for="tel">PHONE NUMBER:</label>
-        <input type="tel" name="tel" id="tel" />
-
-        <br><br>
-        <label for="email">EMAIL:</label>
-        <input type="email" name="email" id="email">
-
-        <br><br>
-        <label for="att">Attempt:</label>
-        <input type="number" name="att" id="att">
-
-        <br><br>
-        <label for="URL">HOMEPAGE:</label>
-        <input type="url" name="URL" id="URL">
-
-        <br><br>
-        <label for="language">SELECT LANGUAGE</label>
-        <select name="language" id="language">
-          <option value="SELECT">SELECT</option>
-          <option value="C">C</option>
-          <option value="C++">C++</option>
-          <option value="JAVA">JAVA</option>
-          <option value="PYTHON">PYTHON</option>
-          <BR></BR>
-        </select>
-
-        <br><br>
-        <label for="file">Upload:</label>
-        <input type="file" name="file" id="file">
-
-        <br><br>
-        <input type="submit">
-        <br><br>
-        <input type="reset">
-
-
-
-
-      </form>
-    </fieldset>
+        <h3>Classis Cotton T-Shirt</h3>
+        <p>
+          Soft, breathable cotton. Regular fit. Available in multiple colors.
+        </p>
+        <div class="price">
+        <span id="final-price">₹799</span>
+        <span id="cut">₹1,199</span><br />
+        </div>
+        <!-- <div align="center" id="add-to-cart">Add to Cart</div>
+      </div> -->
+        <button id="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
   </body>
 </html>
